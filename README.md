@@ -1,4 +1,4 @@
-<img src="assets/icon.svg" width="64" height="64" alt="">
+![Ocean の実行画面。青空の下、うねる海面に白波が広がる](assets/ocean.jpg)
 
 # Ocean
 

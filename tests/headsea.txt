@@ -1,0 +1,26 @@
+0 tap 1
+1 down q
+8 up q
+8 drag -37 -9
+10 drag -35 -9
+12 drag -35 -9
+14 drag -33 -9
+15 down left
+50 up left
+50 down shift
+51 down w
+180 drag 10 -14
+240 drag -10 14
+389 down d
+445 up d
+502 up shift
+523 up w
+577 tap 3
+588 tap 1
+589 down q
+599 up q
+608 drag 44 -44
+650 down down
+661 up down
+672 down w
+701 up w
